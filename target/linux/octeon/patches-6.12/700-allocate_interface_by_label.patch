@@ -11,6 +11,7 @@ label = "lan0";
 
 Tested-by: Johannes Kimmel <fff@bareminimum.eu>
 Signed-off-by: Roman Kuzmitskii <damex.pp@icloud.com>
+---
 --- a/drivers/staging/octeon/ethernet.c
 +++ b/drivers/staging/octeon/ethernet.c
 @@ -406,8 +406,12 @@ static int cvm_oct_common_set_mac_addres

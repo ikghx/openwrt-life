@@ -14,7 +14,7 @@ hard requirement to not allow local packet delivery.
 
 Signed-off-by: Stephen Hemminger <stephen@networkplumber.org>
 Signed-off-by: Felix Fietkau <nbd@nbd.name>
-
+---
 --- a/net/bridge/br_input.c
 +++ b/net/bridge/br_input.c
 @@ -245,6 +245,9 @@ static void __br_handle_local_finish(str

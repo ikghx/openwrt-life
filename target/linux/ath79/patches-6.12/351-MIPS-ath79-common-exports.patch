@@ -11,7 +11,6 @@ as a module and the build will fail like this:
 ERROR: modpost: "ath79_pll_base" [drivers/net/ethernet/atheros/ag71xx/ag71xx.ko] undefined!
 
 The ath79_pll_base symbol is accessed in the ath79_pll_wr() inline function.
-
 ---
  arch/mips/ath79/common.c                      | 1 +
  1 file changed, 1 insertions(+)

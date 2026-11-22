@@ -12,7 +12,7 @@ SoCs.
 Link: https://github.com/freifunk-gluon/gluon/issues/2904
 
 Signed-off-by: David Bauer <mail@david-bauer.net>
-
+---
 --- a/drivers/reset/reset-ath79.c
 +++ b/drivers/reset/reset-ath79.c
 @@ -12,8 +12,11 @@

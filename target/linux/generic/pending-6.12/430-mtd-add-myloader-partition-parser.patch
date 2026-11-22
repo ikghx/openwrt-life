@@ -9,7 +9,7 @@ lede-commit: d8bf22859b51faa09d22c056fe221a45d2f7a3b8
 Signed-off-by: Florian Fainelli <f.fainelli@gmail.com>
 [adjust for kernel 5.4, add myloader.c to patch]
 Signed-off-by: Adrian Schmutzler <freifunk@adrianschmutzler.de>
-
+---
 --- a/drivers/mtd/parsers/Kconfig
 +++ b/drivers/mtd/parsers/Kconfig
 @@ -62,6 +62,22 @@ config MTD_CMDLINE_PARTS

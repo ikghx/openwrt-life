@@ -11,7 +11,7 @@ mode. This reduces transfer speeds but ensures a reboot whether from
 userspace or following a kernel panic is always working.
 
 Signed-off-by: David Bauer <mail@david-bauer.net>
-
+---
 --- a/arch/arm64/boot/dts/rockchip/rk3328-roc-cc.dts
 +++ b/arch/arm64/boot/dts/rockchip/rk3328-roc-cc.dts
 @@ -336,7 +336,6 @@

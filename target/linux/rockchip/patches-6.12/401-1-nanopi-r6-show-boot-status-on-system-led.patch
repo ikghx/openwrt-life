@@ -1,7 +1,7 @@
 From de9ad11dac094b6074c9b23341acbc28806404ae Mon Sep 17 00:00:00 2001
 From: Michel Lespinasse <michel@lespinasse.org>
 Date: Thu, 16 Jan 2025 00:50:01 -0800
-Subject: [PATCH] arm64: dts: rockchip: nanopi-r6: show boot progress on system LED
+Subject: [PATCH] Nanopi R6: show boot progress on the system LED
 
 Set up openwrt to show boot progress on the nanopi R6S or R6C system LED.
 

@@ -8,6 +8,7 @@ it will crash. Since it tries to look up the MDIO bus using compatible strings t
 aren't upstreamed, add the vendor compatible.
 
 Signed-off-by: George Moussalem <george.moussalem@outlook.com>
+---
 --- a/arch/arm64/boot/dts/qcom/ipq5018.dtsi
 +++ b/arch/arm64/boot/dts/qcom/ipq5018.dtsi
 @@ -219,7 +219,7 @@

@@ -167,7 +167,7 @@ Christian Marangi (9):
  create mode 100644 drivers/net/phy/air_an8855.c
  create mode 100644 drivers/nvmem/an8855-efuse.c
  create mode 100644 include/linux/mfd/airoha-an8855-mfd.h
-
+---
 --- a/drivers/mfd/Kconfig
 +++ b/drivers/mfd/Kconfig
 @@ -53,6 +53,16 @@ config MFD_ALTERA_SYSMGR
