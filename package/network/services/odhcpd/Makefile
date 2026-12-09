@@ -12,9 +12,9 @@ PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL=$(PROJECT_GIT)/project/odhcpd.git
-PKG_MIRROR_HASH:=b9bd30d14f79e34b9f3511a511ef1cd1c4541568448e91fd02ae9173f12a0b64
-PKG_SOURCE_DATE:=2026-06-29
-PKG_SOURCE_VERSION:=5d7be43f8b9dec0eb47e245cfab81108bb131273
+PKG_MIRROR_HASH:=a37b93f6375a4eda44f09f61643996b6d425dc8681e3c2f3d26d213856811413
+PKG_SOURCE_DATE:=2026-12-05
+PKG_SOURCE_VERSION:=d9dd1aa8a754e434cda67ce6bf6f09d0869ecb08
 
 PKG_MAINTAINER:=Álvaro Fernández Rojas <noltari@gmail.com>
 PKG_LICENSE:=GPL-2.0
@@ -76,7 +76,6 @@ endif
 define Package/odhcpd/install
 	$(INSTALL_DIR) $(1)/usr/sbin/
 	$(INSTALL_BIN) $(PKG_INSTALL_DIR)/usr/sbin/odhcpd $(1)/usr/sbin/
-	$(INSTALL_BIN) ./files/odhcpd-update $(1)/usr/sbin/
 	$(INSTALL_DIR) $(1)/etc/init.d
 	$(INSTALL_BIN) ./files/odhcpd.init $(1)/etc/init.d/odhcpd
 	$(INSTALL_DIR) $(1)/etc/uci-defaults

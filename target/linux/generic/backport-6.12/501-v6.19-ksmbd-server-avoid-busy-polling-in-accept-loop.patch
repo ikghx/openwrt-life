@@ -120,7 +120,7 @@ Signed-off-by: Steve French <stfrench@microsoft.com>
  
  			iface->state = IFACE_STATE_DOWN;
  			break;
-@@ -708,7 +678,6 @@ static struct interface *alloc_iface(cha
+@@ -713,7 +683,6 @@ static struct interface *alloc_iface(cha
  	iface->name = ifname;
  	iface->state = IFACE_STATE_DOWN;
  	list_add(&iface->entry, &iface_list);
