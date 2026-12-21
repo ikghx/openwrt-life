@@ -21,7 +21,7 @@ Signed-off-by: Paul Spooren <mail@aparcar.org>
 
 --- a/Makefile
 +++ b/Makefile
-@@ -1029,6 +1029,11 @@ KBUILD_CFLAGS += -fno-builtin-wcslen
+@@ -1045,6 +1045,11 @@ export CFLAGS_GCOV
  
  # change __FILE__ to the relative path from the srctree
  KBUILD_CPPFLAGS += $(call cc-option,-fmacro-prefix-map=$(srctree)/=)
